@@ -19,3 +19,5 @@ print(subtract(10,5))
 
 def mutliplt(a : int , b : int):
     return a * b
+
+print(mutliplt(10, 10))
