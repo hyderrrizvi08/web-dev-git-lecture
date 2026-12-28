@@ -21,3 +21,4 @@ def mutliplt(a : int , b : int):
     return a * b
 
 print(mutliplt(10, 10))
+print(mutliplt(3,0))
