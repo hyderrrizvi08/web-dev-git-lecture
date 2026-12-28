@@ -15,3 +15,14 @@ def subtract(a : int , b: int):
     return a - b
 
 print(subtract(10,5))
+
+
+def mutliplt(a : int , b : int):
+    if (a < 0 | b < 0 ):
+             return {" No zero here !! "}
+    return a * b
+
+print(mutliplt(10, 10))
+print(mutliplt(3,0))
+print(mutliplt(0.1, 100))
+print(mutliplt(100,1000))
