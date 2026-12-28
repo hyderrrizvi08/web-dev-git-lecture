@@ -18,8 +18,8 @@ print(subtract(10,5))
 
 
 def mutliplt(a : int , b : int):
-    if (a < b ):
-             return {"Num a must be greater then b "}
+    if (a < 0 | b < 0 ):
+             return {" No zero here !! "}
     return a * b
 
 print(mutliplt(10, 10))
