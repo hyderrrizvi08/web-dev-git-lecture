@@ -23,3 +23,4 @@ def mutliplt(a : int , b : int):
 print(mutliplt(10, 10))
 print(mutliplt(3,0))
 print(mutliplt(0.1, 100))
+print(mutliplt(100,1000))
